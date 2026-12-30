@@ -41,6 +41,7 @@ AUTH_TYPE_REQUIREMENTS = {
 KNOWN_MIXED_AUTH_SERVICES = {'bedrock'}
 KNOWN_MIXED_AUTH_SCHEMES = {'aws.auth#sigv4', 'smithy.api#httpBearerAuth'}
 
+
 def _all_test_cases():
     session = create_session()
     loader = session.get_component('data_loader')
